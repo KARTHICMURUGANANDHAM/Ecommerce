@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom colors inspired by provided screenshots */
+:root{
+  --accent-gradient: linear-gradient(90deg,#00c2b8,#ff8a00);
+}
+body{ background:#fff; font-family: Inter, ui-sans-serif, system-ui; }
+.container{ max-width:1200px; margin:0 auto; }
+.header-hero{
+  background: linear-gradient(135deg, #00c2b8 0%, #ff8a00 100%);
+  color: white;
+  border-radius: 14px;
+  padding: 56px;
+}
+.card{
+  border-radius: 12px;
+  background:white;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
